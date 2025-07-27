@@ -138,7 +138,7 @@ then press enter:
 ```
 ============================================================
 
- catalog: 101 One Hit Wonders
+ catalog: Songs of the 50s
 
  listen to the whole song,
  or [space] to pause,
