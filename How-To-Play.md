@@ -40,17 +40,17 @@ music
            Gals              vs               Guys
             0                                  0
 ============================================================
-Select one of the 1127 following songs: 0 played
+Select one of the 279 following songs: 0 played
 --------------------
-( a ) Classical Music (19/19 songs)
-( b ) Disco Music (58/58 songs)
-( c ) Instrumentals (466/466 songs)
-( d ) Misc Country (113/113 songs)
-( e ) Misc Rock  (160/160 songs)
-( f ) Songs of the 50s (86/86 songs)
-( g ) Songs of the 60s (58/58 songs)
-( h ) Songs of the 70s (60/60 songs)
-( i ) Songs of the 80s (97/97 songs)
+( a ) Classical Music (25/25 songs)
+( b ) Disco Music (15/15 songs)
+( c ) Instrumentals (22/22 songs)
+( d ) Misc Country (22/22 songs)
+( e ) Misc Rock  (15/15 songs)
+( f ) Songs of the 50s (48/48 songs)
+( g ) Songs of the 60s (50/50 songs)
+( h ) Songs of the 70s (43/43 songs)
+( i ) Songs of the 80s (39/39 songs)
 ----------
 ( r ) Random song    ( o ) Override mode    ( t ) Team menu
 ( ? ) help           ( q ) quit game        ( x ) Shutdown
@@ -108,7 +108,7 @@ then press enter:
 #### Note:
 * Enter will return to previous menu.
 * Select next song "n", to start next round.
-* Menu selection "a" will now show "( a ) Classical Music (18/19 songs)"
+* Menu selection "a" will now show "( a ) Classical Music (24/25 songs)"
 
 #### Optional Teams menu
 ```
@@ -152,11 +152,11 @@ then press enter:
 ```
 ============================================================
 
- catalog: 101 One Hit Wonders
+ catalog: Songs of the 50s
 
- title: Baker Street
+ title: My Truly, Truly Fair
 
- artist: Gerry Rafferty
+ artist: Guy Mitchell
 
 ============================================================
 
